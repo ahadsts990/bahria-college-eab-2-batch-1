@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    background-color: red;
+    padding: 1em;
+    position: sticky;
+    top: 0;
+}
+
+ul{
+    color: white;
+}
+
+li{
+    list-style: none;
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+li:hover{
+    color: rgb(29, 209, 228);
+}

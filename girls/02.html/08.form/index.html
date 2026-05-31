@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <h1>Form</h1>
+
+    <input type="search" placeholder="search here" />
+    <br />
+    <br />
+    <br />
+
+    <form>
+
+        <fieldset>
+
+            <legend>
+                <h1>Admission Form</h1>
+            </legend>
+
+            <label>
+                User Name:
+                <input type="text" placeholder="Enter your name" required minlength="4" maxlength="12" />
+            </label>
+            <br />
+            <br />
+            <label>
+                Email:
+                <input type="email" placeholder="Enter your email" required />
+            </label>
+            <br />
+            <br />
+            <label>
+                Age:
+                <input type="number" placeholder="Enter your age" required min="12" max="30" />
+            </label>
+            <br />
+            <br />
+            <label>
+                Password:
+                <input type="password" placeholder="Enter your password" required />
+            </label>
+            <br />
+            <br />
+            <label>
+                Date of birth:
+                <input type="date" required />
+            </label>
+            <br />
+            <br />
+            <label>
+                Meeting time:
+                <input type="datetime-local" />
+            </label>
+            <br />
+            <br />
+            <label>
+                Fav color:
+                <input type="color" required />
+            </label>
+            <br />
+            <br />
+            <label>
+                Fav range:
+                <input type="range" />
+            </label>
+            <br />
+            <br />
+            <label>
+                Address:
+                <textarea required placeholder="enter your address"></textarea>
+            </label>
+            <br />
+            <br />
+            <p>Gender</label>
+                <label>
+                    Male
+                    <input type="radio" name="gender" required />
+                </label>
+                <label>
+                    Female
+                    <input type="radio" name="gender" required />
+                </label>
+                <label>
+                    Other
+                    <input type="radio" name="gender" required />
+                </label>
+
+                <br />
+                <br />
+
+            <p>Select your vehicles</label>
+                <br />
+
+                <label>
+                    Bike
+                    <input type="checkbox" />
+                </label>
+                <label>
+                    Car
+                    <input type="checkbox" />
+                </label>
+                <label>
+                    Truck
+                    <input type="checkbox" />
+                </label>
+                <label>
+                    Boat
+                    <input type="checkbox" />
+                </label>
+                <label>
+                    Helicopter
+                    <input type="checkbox" />
+                </label>
+
+                <br />
+                <br />
+
+                <label>
+                    Select your country
+                    <select required>
+                        <option>Pakistan</option>
+                        <option>Australia</option>
+                        <option>England</option>
+                        <option>Ireland</option>
+                        <option>Canada</option>
+                    </select>
+                </label>
+
+                <br />
+                <br />
+
+                <label>
+                    choose your profile picture
+                    <input required type="file" />
+                </label>
+
+                <br />
+                <br />
+
+                <button type="submit">Submit Now</button>
+
+        </fieldset>
+    </form>
+
+</body>
+
+</html>

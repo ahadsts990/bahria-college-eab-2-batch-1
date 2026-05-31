@@ -1,0 +1,12 @@
+body{
+    padding: 20px;
+}
+
+.my-card{
+    display: inline-block!important;
+}
+
+.slider-image{
+    height: 400px;
+    object-fit: cover;
+}

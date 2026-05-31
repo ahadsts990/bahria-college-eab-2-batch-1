@@ -1,0 +1,29 @@
+.container{
+    background-color: orange; 
+    height: 800px;
+    /* width: 800px; */
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-between;
+    justify-content: center;
+
+    align-items: flex-end;
+    align-items: flex-start;
+    align-items: center;
+
+    column-gap: 50px;
+    row-gap: 20px;
+}
+
+.child{
+    background-color: rgb(107, 7, 7);
+    width: 100px;
+    height: 100px;
+    border: 2px solid white;
+    color: white;
+    font-size: 32px;
+    text-align: center;
+}

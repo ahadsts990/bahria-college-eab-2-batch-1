@@ -1,0 +1,18 @@
+.click{
+    background-color: green;
+    color: white;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    /* position: fixed;
+    top: 0;
+    left: 0; */
+    position: sticky;
+    top: 20px;
+    left: 0;
+    z-index: -10;
+}
+
+h1{
+    z-index: 20;
+}

@@ -1,0 +1,13 @@
+<h1></h1>       ==>     heading_1
+<h2></h2>       ==>     heading_2
+<h3></h3>       ==>     heading_3
+<h4></h4>       ==>     heading_4
+<h5></h5>       ==>     heading_5
+<h6></h6>       ==>     heading_6
+<p></p>         ==>     paragraph
+<b></b>         ==>     bold
+<i></i>         ==>     italic
+<u></u>         ==>     underline
+<s></s>         ==>     strike_through
+<sup></sup>     ==>     super_script
+<sub></sub>     ==>     sub_script

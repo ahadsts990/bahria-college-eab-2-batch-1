@@ -1,0 +1,43 @@
+*{
+    color: orange;
+}
+
+body{
+    background-color: rgb(224, 95, 95);
+}
+
+h2{
+    background-color: aquamarine;
+}
+
+p{
+    background-color: blue;
+}
+
+.my-para-1{
+    color: yellow;
+}
+
+.last-wali-heading{
+    background-color: gray;
+}
+
+#paragraph{
+    background-color: red;
+}
+
+.sindh{
+    padding: 1em;
+    background-color: green;
+}
+
+/* .pakistan p, .pakistan i */
+/* .pakistan *{
+    background-color: pink;
+    color: black;
+} */
+
+.pakistan>p, .pakistan > i{
+    background-color: pink;
+    color: black;
+}

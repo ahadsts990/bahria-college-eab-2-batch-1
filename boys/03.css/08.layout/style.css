@@ -1,0 +1,51 @@
+header{
+    background-color: red;
+    padding: 1em;
+}
+
+saqlain{
+    display: inline-block;
+    background-color: red;
+    color: white;
+    width: 200px;
+    height: 100px;
+    padding: 1em;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #033f0a 0%, #80ab0d 100%);
+}
+
+saqlain:hover{
+    background-color: orange;
+}
+
+karachi{
+    display: inline-block;
+    background-color: firebrick;
+    color: white;
+    width: 500px;
+    height: 400px;
+}
+
+
+.my-img{
+    width: 400px;
+    height: 400px;
+    background-image: url("./chair.jfif");
+    padding: 1em;
+    color: white;
+}
+
+.main{
+    background: linear-gradient(0deg,green 0%, red 100%);
+    width: 400px;
+    height: 400px;
+}
+
+
+
+/* 
+    bootstrap
+    icons
+    flexbox
+    media query
+*/

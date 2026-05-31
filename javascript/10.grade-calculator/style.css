@@ -1,0 +1,19 @@
+*{
+    font-family: Impact;
+    letter-spacing: 6px;
+    text-align: center;
+}
+
+img{
+    width: 400px;
+    height: 400px;
+}
+
+body{
+    margin-top: 60px;
+    font-size: 150%;
+}
+
+h1{
+    color: #59326B;
+}

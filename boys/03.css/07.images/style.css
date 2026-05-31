@@ -1,0 +1,21 @@
+body{
+    background-image: url(./Untitled.png);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+}
+
+img{
+    width: 300px;
+    height: 600px;
+    object-fit: cover;
+    background-color: black;
+    object-position: right;
+}
+
+h1{
+   color: white;
+    text-align: center;
+    font-size: 5em;
+    text-shadow: 2px 2px 5px black;
+}

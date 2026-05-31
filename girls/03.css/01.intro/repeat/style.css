@@ -1,0 +1,55 @@
+*{
+    /* color: brown; */
+    background-color: yellow;
+}
+
+ul, li{
+    background-color: aqua;
+}
+
+li{
+    background-color: burlywood;
+}
+
+h1{
+    background-color: orange;
+}
+
+.my-heading{
+    background-color: pink;
+    color: blueviolet;
+}
+
+#head-2{
+    background-color: skyblue;
+}
+
+.pakistan{
+    background-color: green;
+    padding: 1em;
+}
+
+/* .pakistan>p, ===> child selector ===> direct child ko dekhta hai */
+/* .pakistan p, ===> descendant selector ===> saary khandaan ko dekhta hai */
+.pakistan h2{
+    background-color: aqua;
+    color: black;
+}
+
+h3{
+    background-color: purple!important;
+    color: beige!important;
+}
+
+h3{
+    background-color: khaki;
+    color: blue;
+}
+
+.parent{
+    color: darkgreen;
+}
+
+i{
+    color: blueviolet;
+}

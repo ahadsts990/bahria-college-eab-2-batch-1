@@ -1,0 +1,17 @@
+header{
+    width: 300px;
+    height: 300px;
+    background-color: orange;
+}
+footer{
+    width: 300px;
+    height: 300px;
+    background-color: pink;
+}
+
+.kashif{
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    background-color: rgb(9, 112, 215);
+}

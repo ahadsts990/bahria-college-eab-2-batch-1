@@ -1,0 +1,128 @@
+*{
+    font-family: "Redressed", cursive;
+}
+
+.footer {
+  background: #111;
+  color: #eee;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: #bbb;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-section a:hover {
+  color: #fff;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-links a {
+    margin: 0 8px;
+  }
+}
+
+img{
+  height: 400px;
+  object-fit: cover;
+}
+
+.text{
+  font-size: 24px;
+  padding: 24px 48px 24px 48px;
+}
+
+.card-img-top{
+  height: 200px;
+}
+
+.card{
+  display: inline-block;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.cards{
+   padding: 0px 36px 24px 36px;
+}
+
+h1{
+  text-align: center;
+  font-weight: bold;
+  color: brown;
+  margin-top: 24px;
+}
+
+.whatsapp-btn{
+  background-color: green;
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  border-radius: 100px;
+  color: white;
+  padding: 12px;
+  font-size: 32px;
+  width: 80px;
+  text-align: center;
+}
+
+/* https://bahria-college.netlify.app/ */

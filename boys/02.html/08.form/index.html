@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <h1>Form</h1>
+
+    <input type="search" placeholder="Search here..." />
+    <br />
+    <hr />
+    <br />
+
+    <form>
+
+        <fieldset>
+
+            <legend>
+                <h2>
+                    <i>Admission For</i>
+                </h2>
+            </legend>
+
+            <label>
+                User name:
+                <input type="text" placeholder="Enter your name" required minlength="3" maxlength="12" />
+            </label>
+
+            <br />
+            <br />
+
+            <label>
+                Age:
+                <input type="number" placeholder="Enter your age" required min="12" max="50" />
+            </label>
+            <br />
+            <br />
+            <label>
+                Your Password:
+                <input type="password" placeholder="Enter your password" required />
+            </label>
+            <br />
+            <br />
+            <input type="range" />
+            <br />
+            <br />
+            <input type="color" />
+            <br />
+            <br />
+            <input type="date" required />
+            <br />
+            <br />
+            <input type="datetime-local" />
+            <br />
+            <br />
+            <label>
+                Address:
+                <textarea required placeholder="enter your address"></textarea>
+            </label>
+
+            <br />
+            <br />
+            <p>Select gender</p>
+
+            <br />
+
+            <label>
+                male
+                <input type="radio" name="gender" required />
+            </label>
+            <label>
+                female
+                <input type="radio" name="gender" required />
+            </label>
+
+            <br />
+            <br />
+
+            <p>select vehicles</p>
+            <br />
+
+            <label>
+                <input type="checkbox" />
+                Bike
+            </label>
+            <br />
+            <label>
+                <input type="checkbox" />
+                Car
+            </label>
+            <br />
+            <label>
+                <input type="checkbox" />
+                Truck
+            </label>
+            <br />
+            <label>
+                <input type="checkbox" />
+                Helicopter
+            </label>
+
+            <br />
+            <br />
+
+            <p>select your country</p>
+
+            <select>
+                <option>Pakistan</option>
+                <option>India</option>
+                <option>Srilanka</option>
+                <option>Afghanistan</option>
+                <option>Bangladesh</option>
+            </select>
+
+            <br />
+            <br />
+
+            <label>
+                Select your profile picture:
+                <input type="file" required />
+            </label>
+
+            <br />
+            <br />
+
+            <button type="submit">Submit Now</button>
+
+            <br />
+            <br />
+            <br />
+            <br />
+            <br />
+            <br />
+
+        </fieldset>
+    </form>
+
+
+</body>
+
+</html>

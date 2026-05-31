@@ -1,0 +1,78 @@
+*{
+    font-family: sans-serif;
+    cursor: crosshair;
+    cursor: default;
+    cursor: pointer;
+    cursor: move;
+    cursor: text;
+    cursor: wait;
+    cursor: help;
+    cursor: auto;
+}
+
+ul, ol{
+    color: red;
+    background-color: yellow;
+}
+
+li{
+    background-color: yellow;
+
+    list-style-type: armenian;
+    list-style-type: decimal;
+    list-style-type: decimal-leading-zero;
+    list-style-type: disc;
+    list-style-type: square;
+    list-style-type: lower-roman;
+    list-style-type: upper-alpha;
+    list-style-type: lower-alpha;
+    list-style-type: circle;
+
+}
+
+table{
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    text-transform: uppercase;
+    border-collapse:collapse ;
+    text-align: center;
+}
+
+td:hover{
+    background-color: orange;
+}
+
+fieldset{
+    border-style: double;
+    border-color: black;
+    border-width: 2px;
+    border-radius: 20px;
+}
+
+input{
+    border-radius: 8px;
+    padding: 4px;
+}
+
+button{
+    border-radius: 8px;
+    padding: 4px;
+    background-color: orange;
+}
+
+legend{
+    font-style: italic;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: rgb(172, 115, 9);
+    color: white;
+    cursor: pointer;
+}
+
+label{
+    cursor: pointer;
+}

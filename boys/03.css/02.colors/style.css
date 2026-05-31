@@ -1,0 +1,13 @@
+h1{
+    color: purple;
+    color: rgb(14, 136, 115);
+    /* 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, a, b, c, d, e, f */
+    color: #1a799f;
+    color: white;
+
+    background-color: red;
+    background-color: rgb(120, 177, 14);
+    background-color:#3a64ce;
+
+    opacity: 0.8;
+}

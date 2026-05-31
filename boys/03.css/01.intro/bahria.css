@@ -1,0 +1,72 @@
+/* class
+element name
+universal */
+
+.hellow{
+    color: blueviolet;
+}
+
+body{
+    color: green;
+}
+
+p{
+    background-color: aquamarine!important;
+    color: blue!important;
+}
+
+p.my-para{
+    background-color: darkblue;
+    color: orange;
+}
+
+p.my-para{
+    background-color: black;
+    color: rgb(6, 5, 5);
+}
+
+*{
+    background-color: yellow;
+}
+
+
+h3{
+    background-color: brown;
+    color: white;
+}
+
+ol, li{
+    background-color: black;
+    color: white;
+}
+
+h1{ 
+    background-color: rgb(152, 215, 254);
+    color: rgb(92, 133, 10);
+}
+
+.my-heading{
+    background-color: purple;
+    color: bisque;
+}
+
+#my-head-23{
+    background-color: rgb(25, 132, 50);
+    color: orange;
+}
+
+.pakistan{
+    background: green;
+    padding: 1em;
+}
+
+/* .pakistan>h5{
+    background-color: red;
+    color: aqua;
+} */
+
+.pakistan *{
+    background-color: red;
+    color: aqua;
+}
+

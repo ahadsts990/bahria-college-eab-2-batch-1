@@ -1,0 +1,9 @@
+h1{
+    /* color: red; */
+    /* color: rgba(12, 136, 47, 0.705); 0 to 255 */
+    /* 0..... f..... 0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f */
+    color: #ffffff;
+    background-color: red;
+    background-color: rgb(69, 147, 86);
+    background-color: #3292ce;
+}
